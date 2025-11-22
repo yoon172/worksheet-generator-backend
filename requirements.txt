@@ -1,0 +1,45 @@
+# Core Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.12
+
+# OpenAI and LangChain
+openai==1.54.0
+langchain==0.3.7
+langchain-openai==0.2.8
+langchain-qdrant==0.2.0
+langchain-text-splitters==0.3.2
+langchain-core==0.3.17
+
+# Vector Database
+qdrant-client==1.11.3
+
+# Token counting
+tiktoken==0.8.0
+
+# OCR Dependencies
+PyPDF2==3.0.1
+Pillow==10.4.0
+python-magic==0.4.27
+
+# Optional OCR for scanned documents (install separately if needed)
+pytesseract==0.3.10
+pdf2image==1.17.0
+# Note: Requires tesseract system package: apt-get install tesseract-ocr (Linux) or brew install tesseract (Mac)
+
+# Environment and Configuration
+python-dotenv==1.0.1
+pydantic==2.9.0
+pydantic-settings==2.5.0
+
+# Testing
+pytest==8.3.0
+pytest-asyncio==0.24.0
+pytest-cov==5.0.0
+httpx==0.27.0
+
+# Development
+black==24.8.0
+flake8==7.1.0
+mypy==1.11.0
+
